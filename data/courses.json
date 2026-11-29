@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T19:25:03.049660+00:00",
-  "count": 180,
-  "course_count": 75,
+  "updated": "2026-11-29T01:49:47.939100+00:00",
+  "count": 183,
+  "course_count": 78,
   "news_count": 105,
   "items": [
     {
@@ -463,6 +463,36 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=106"
+    },
+    {
+      "id": "e4aa49328311",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf"
+    },
+    {
+      "id": "ea8224f1c0a7",
+      "title": "推動學術與實務對話｜【研討會轉知】2026第二屆大林慈濟醫院整形外科國際研討會",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/index.php/news/25-the-project/308-2026"
+    },
+    {
+      "id": "fb38c785d1dd",
+      "title": "【課程訊息】2026年Woundexpert ICW國際傷口師認證課程：台中場(中山醫)",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/index.php/news/25-the-project/306-2026woundexpert-icw-"
     },
     {
       "id": "2074c2677272",
@@ -1732,7 +1762,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=75115074b&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -1742,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=75115074b&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -1752,7 +1782,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=372280c85&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=75115074b&_ss=r"
     },
     {
       "id": "715383a36e2a",
