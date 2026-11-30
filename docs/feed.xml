@@ -5,7 +5,7 @@
   <link>https://emsipbyluke.netlify.app</link>
   <description>自動彙整台灣及國際急救相關單位課程與最新消息</description>
   <language>zh-TW</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:23:04 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 12:44:27 +0000</lastBuildDate>
   <ttl>180</ttl>
   <item>
     <title>【課程】115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會</title>
@@ -16,12 +16,28 @@
     <description>【課程】115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會（來源：台灣急診醫學會）</description>
   </item>
   <item>
+    <title>【課程】看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33504</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33504</guid>
+    <pubDate>2026-12-04</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
     <title>【課程】115年災難應變與醫療聯合討論會(台大場) 社團法人台灣急診醫學會</title>
     <link>https://www.sem.org.tw/Activity/A/Details/33533</link>
     <guid>https://www.sem.org.tw/Activity/A/Details/33533</guid>
     <pubDate>2026-12-08</pubDate>
     <category>台灣急診醫學會 - 台灣學會</category>
     <description>【課程】115年災難應變與醫療聯合討論會(台大場) 社團法人台灣急診醫學會（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
+    <title>【課程】外傷繼續教育課程 急重症醫療中心與急診科</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33503</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33503</guid>
+    <pubDate>2026-12-10</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】外傷繼續教育課程 急重症醫療中心與急診科（來源：台灣急診醫學會）</description>
   </item>
   <item>
     <title>【課程】急診創傷訓練課程ETTC 高雄榮總</title>
@@ -32,12 +48,44 @@
     <description>【課程】急診創傷訓練課程ETTC 高雄榮總（來源：台灣急診醫學會）</description>
   </item>
   <item>
+    <title>【課程】高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33507</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33507</guid>
+    <pubDate>2026-12-12</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
+    <title>【課程】急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33530</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33530</guid>
+    <pubDate>2026-12-18</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
+    <title>【課程】AHA ACLS provider hybrid 高雄長庚急診醫學部</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33518</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33518</guid>
+    <pubDate>2026-12-18</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】AHA ACLS provider hybrid 高雄長庚急診醫學部（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
     <title>【課程】JCMIT 2026 國際醫學資訊聯合研討會</title>
     <link>https://jcmit2026.medinfo.org.tw/</link>
     <guid>https://jcmit2026.medinfo.org.tw/</guid>
     <pubDate>2026-12-19</pubDate>
     <category>台灣醫學資訊學會 - 台灣學會</category>
     <description>【課程】JCMIT 2026 國際醫學資訊聯合研討會（來源：台灣醫學資訊學會）</description>
+  </item>
+  <item>
+    <title>【課程】急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33508</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33508</guid>
+    <pubDate>2026-12-26</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區（來源：台灣急診醫學會）</description>
   </item>
   <item>
     <title>【課程】116年住院醫師緊急醫療系統訓練課程(北榮場)【線上+實體】 社團法人台灣急診醫學會</title>
@@ -80,14 +128,6 @@
     <description>【課程】116年急診住院醫師期中能力進展評量 社團法人台灣急診醫學會（來源：台灣急診醫學會）</description>
   </item>
   <item>
-    <title>【消息】【ED Transforming！急診智慧轉型研討會】—台灣急診管理學會第六屆第一次會員大會暨學術研討會</title>
-    <link>https://www.sem.org.tw/News/10/Details/1646</link>
-    <guid>https://www.sem.org.tw/News/10/Details/1646</guid>
-    <pubDate>2026-09-08</pubDate>
-    <category>台灣急診醫學會 - 台灣學會</category>
-    <description>【消息】【ED Transforming！急診智慧轉型研討會】—台灣急診管理學會第六屆第一次會員大會暨學術研討會（來源：台灣急診醫學會）</description>
-  </item>
-  <item>
     <title>【消息】EMS news letter - 雙月刊</title>
     <link>https://www.sem.org.tw/News/11/Details/967</link>
     <guid>https://www.sem.org.tw/News/11/Details/967</guid>
@@ -102,22 +142,6 @@
     <pubDate>2026-09-24</pubDate>
     <category>台灣急診醫學會 - 台灣學會</category>
     <description>【消息】申請「特定美容醫學處置曁（一般）美容醫學手術之訓練課程時數」抵免（來源：台灣急診醫學會）</description>
-  </item>
-  <item>
-    <title>【消息】公告「2026年EMS金梧桐獎」獲獎人員/團體</title>
-    <link>https://www.sem.org.tw/News/10/Details/1659</link>
-    <guid>https://www.sem.org.tw/News/10/Details/1659</guid>
-    <pubDate>2026-09-29</pubDate>
-    <category>台灣急診醫學會 - 台灣學會</category>
-    <description>【消息】公告「2026年EMS金梧桐獎」獲獎人員/團體（來源：台灣急診醫學會）</description>
-  </item>
-  <item>
-    <title>【消息】轉知「第44屆台灣微整形美容醫學會研討會 (預計核發特管時數)」活動訊息</title>
-    <link>https://www.sem.org.tw/News/10/Details/1667</link>
-    <guid>https://www.sem.org.tw/News/10/Details/1667</guid>
-    <pubDate>2026-10-13</pubDate>
-    <category>台灣急診醫學會 - 台灣學會</category>
-    <description>【消息】轉知「第44屆台灣微整形美容醫學會研討會 (預計核發特管時數)」活動訊息（來源：台灣急診醫學會）</description>
   </item>
   <item>
     <title>【消息】公告「115年十大優秀急診護理師獲選名單」</title>
@@ -462,30 +486,6 @@
     <pubDate>None</pubDate>
     <category>台灣呼吸道處理醫學會 - 台灣學會</category>
     <description>【課程】2023年年會活動（來源：台灣呼吸道處理醫學會）</description>
-  </item>
-  <item>
-    <title>【消息】台灣呼吸道處理醫學會</title>
-    <link>https://www.tsamairway.org.tw</link>
-    <guid>https://www.tsamairway.org.tw</guid>
-    <pubDate>None</pubDate>
-    <category>台灣呼吸道處理醫學會 - 台灣學會</category>
-    <description>【消息】台灣呼吸道處理醫學會（來源：台灣呼吸道處理醫學會）</description>
-  </item>
-  <item>
-    <title>【消息】歷年年會資訊</title>
-    <link>https://www.tsamairway.org.tw/blank-15</link>
-    <guid>https://www.tsamairway.org.tw/blank-15</guid>
-    <pubDate>None</pubDate>
-    <category>台灣呼吸道處理醫學會 - 台灣學會</category>
-    <description>【消息】歷年年會資訊（來源：台灣呼吸道處理醫學會）</description>
-  </item>
-  <item>
-    <title>【消息】2026年年會大會會長的話</title>
-    <link>https://www.tsamairway.org.tw/副本-2025年年會大會會長的話</link>
-    <guid>https://www.tsamairway.org.tw/副本-2025年年會大會會長的話</guid>
-    <pubDate>None</pubDate>
-    <category>台灣呼吸道處理醫學會 - 台灣學會</category>
-    <description>【消息】2026年年會大會會長的話（來源：台灣呼吸道處理醫學會）</description>
   </item>
 </channel>
 </rss>
