@@ -1,19 +1,9 @@
 {
-  "updated": "2026-11-29T19:47:00.797973+00:00",
-  "count": 183,
-  "course_count": 78,
-  "news_count": 105,
+  "updated": "2026-11-30T02:23:04.792624+00:00",
+  "count": 186,
+  "course_count": 77,
+  "news_count": 109,
   "items": [
-    {
-      "id": "85eff4d1e425",
-      "title": "2026年冬季學術討論會暨1119台灣急診日 社團法人台灣急診醫學會、中山醫學大學附設醫院急診部",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-11-29",
-      "deadline": "2026-11-29",
-      "url": "https://www.sem.org.tw/Activity/A/Details/33128"
-    },
     {
       "id": "a2814db719a3",
       "title": "115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會",
@@ -463,6 +453,46 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=106"
+    },
+    {
+      "id": "fbce3e42c088",
+      "title": "訂購《醫療資訊雜誌》價格調漲公告！",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
+      "id": "4a34d6b45756",
+      "title": "2026下半年醫學資訊管理師/分析師檢定考試題目暨答案公告",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
+      "id": "9c1b6c4691ec",
+      "title": "2026下半年醫資管理師/分析師檢定考場公告，請見附件。",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
+      "id": "a6f354046363",
+      "title": "【代轉】誠摯邀請參加10/16(五)2026台灣健康大數據整合服務平台年會 - 推動可信任研究環境：從原則走向可落實的信任機制，歡迎踴躍報名參加！",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
     },
     {
       "id": "e4aa49328311",
@@ -1045,14 +1075,14 @@
       "url": "https://www.ntuh.gov.tw/ntuh/News.action?q_type=-1&q_itemCode=18247"
     },
     {
-      "id": "80ce9c7cdf7e",
-      "title": "聽見AED｜11月活動時程：初冬將至，守護加溫 】🍁🚑",
+      "id": "89bb32122a52",
+      "title": "聽見AED｜12月活動時程：歲末將至，守護不打烊 】🎄🚑",
       "source": "臺灣愛陌生安全推廣協會",
       "cat": "台灣急救社群",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e8%81%bd%e8%a6%8baed%ef%bd%9c11%e6%9c%88%e6%b4%bb%e5%8b%95%e6%99%82%e7%a8%8b%ef%bc%9a%e5%88%9d%e5%86%ac%e5%b0%87%e8%87%b3%ef%bc%8c%e5%ae%88%e8%ad%b7%e5%8a%a0%e6%ba%ab-%e3%80%91%f0%9f%8d%81/"
+      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e8%81%bd%e8%a6%8baed%ef%bd%9c12%e6%9c%88%e6%b4%bb%e5%8b%95%e6%99%82%e7%a8%8b%ef%bc%9a%e6%ad%b2%e6%9c%ab%e5%b0%87%e8%87%b3%ef%bc%8c%e5%ae%88%e8%ad%b7%e4%b8%8d%e6%89%93%e7%83%8a-%e3%80%91%f0%9f%8e%84/"
     },
     {
       "id": "ad9a66f2a374",
@@ -1075,14 +1105,14 @@
       "url": "https://www.hear-aed.com.tw/news/guardian-faces/guardian-huang-tailin/"
     },
     {
-      "id": "3667f3eb5683",
-      "title": "張宥安：「急救不是一個人的事，是一群人的信念」",
+      "id": "38c215d8bf19",
+      "title": "聽見AED 臉書動態",
       "source": "臺灣愛陌生安全推廣協會",
       "cat": "台灣急救社群",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/guardian-faces/guardian-zhang-youan/"
+      "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
     },
     {
       "id": "b22c2e9061fd",
@@ -1762,7 +1792,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=80996e240&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=92ed7d500&_ss=r"
     },
     {
       "id": "5224942b5b77",
@@ -1772,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=80996e240&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=92ed7d500&_ss=r"
     },
     {
       "id": "ca8d21614ded",
@@ -1782,7 +1812,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=80996e240&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=92ed7d500&_ss=r"
     },
     {
       "id": "715383a36e2a",
