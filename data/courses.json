@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-01T05:23:21.379961+00:00",
+  "updated": "2026-12-02T00:48:37.999809+00:00",
   "count": 189,
-  "course_count": 81,
-  "news_count": 108,
+  "course_count": 80,
+  "news_count": 109,
   "items": [
-    {
-      "id": "a2814db719a3",
-      "title": "115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-01",
-      "deadline": "2026-11-13",
-      "url": "https://www.sem.org.tw/Activity/A/Details/33322"
-    },
     {
       "id": "f8f5f26662b7",
       "title": "看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院",
@@ -53,6 +43,16 @@
       "date": "2026-12-12",
       "deadline": "2026-11-01",
       "url": "https://www.sem.org.tw/Activity/B/Details/33507"
+    },
+    {
+      "id": "92af5f98176c",
+      "title": "急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-18",
+      "deadline": "2026-12-18",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33530"
     },
     {
       "id": "62570103abc2",
@@ -255,6 +255,16 @@
       "url": "https://www.sem.org.tw/News/11/Details/1307"
     },
     {
+      "id": "0236e4bc4186",
+      "title": "115年精進外科系醫師醫療韌性訓練計畫，將於9月~12月辦理六場課程...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/73.html"
+    },
+    {
       "id": "c40c7ebe3f11",
       "title": "【ATLS課表公告】115年第16梯次ATLS再認證課程（台北馬偕紀念醫院）...",
       "source": "台灣外傷醫學會",
@@ -293,16 +303,6 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/news/index.asp?/88.html"
-    },
-    {
-      "id": "ec8bf62e3318",
-      "title": "【論文邀稿資訊】116年年會暨學術演講會邀稿，敬請全體會員踴躍投稿（投稿截止時間延至115年10月30日23:59:59截止）...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/82.html"
     },
     {
       "id": "86005a8326cc",
@@ -685,14 +685,14 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1097.html"
     },
     {
-      "id": "4a249f5358dd",
-      "title": "115年冬季麻醉專科護理師學術研討會",
+      "id": "97b637156841",
+      "title": "116年北區學術研討會",
       "source": "台灣麻醉專科護理學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tana.org.tw/news/learn_info.asp?/799.html"
+      "url": "https://www.tana.org.tw/news/learn_info.asp?/801.html"
     },
     {
       "id": "7f4077aab8c4",
@@ -713,16 +713,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1098.html"
-    },
-    {
-      "id": "b7d3ba88a411",
-      "title": "代登~台灣麻醉醫學會雲嘉地區聯合討論會",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/learn_info.asp?/796.html"
     },
     {
       "id": "5bfcff8d3c72",
@@ -1235,14 +1225,14 @@
       "url": "https://worldextrememedicine.com/extreme-medicine-courses/wemf-prolonged-field-care-course/"
     },
     {
-      "id": "17f164e2e04b",
-      "title": "All Extreme Medicine Courses",
+      "id": "3f73c75e61da",
+      "title": "Conference",
       "source": "World Extreme Medicine",
       "cat": "國際期刊/組織",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://worldextrememedicine.com/product-category/extreme-medicine-courses/all-courses/"
+      "url": "https://worldextrememedicine.com/world-extreme-medicine-conference/"
     },
     {
       "id": "b8d5eb07b1d3",
@@ -1493,16 +1483,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.foamfrat.com/shop-merch"
-    },
-    {
-      "id": "37c0eeae5854",
-      "title": "C-TECC Hosts Workshop at ATMC 2026",
-      "source": "C-TECC",
-      "cat": "戰術救護",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.c-tecc.org/index.php/news/atmc-2026"
     },
     {
       "id": "17fc455f2e13",
@@ -1815,34 +1795,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "ff8c1aa2d07d",
-      "title": "TrueClot Inguinal Packing Trainer (IPT)",
+      "id": "6d97b963ef23",
+      "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/trueclot-inguinal-packing-trainer-ipt?_pos=1&_sid=0cc74f5ee&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=62da41be2&_ss=r"
     },
     {
-      "id": "5224942b5b77",
-      "title": "html sitemap blogs",
+      "id": "40b63028b17c",
+      "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap-blogs?_pos=2&_sid=0cc74f5ee&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=62da41be2&_ss=r"
     },
     {
-      "id": "ca8d21614ded",
-      "title": "html sitemap",
+      "id": "ad37ec9e265d",
+      "title": "Low Titer O Whole Blood Kit - LTOWB",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/pages/html-sitemap?_pos=3&_sid=0cc74f5ee&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=62da41be2&_ss=r"
+    },
+    {
+      "id": "150baf1a6b28",
+      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=62da41be2&_ss=r"
+    },
+    {
+      "id": "94c241ff3438",
+      "title": "Low Titer O Whole Blood Collection Set - LTOWB-V",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=62da41be2&_ss=r"
     },
     {
       "id": "715383a36e2a",

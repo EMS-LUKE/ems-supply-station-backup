@@ -5,16 +5,8 @@
   <link>https://emsipbyluke.netlify.app</link>
   <description>自動彙整台灣及國際急救相關單位課程與最新消息</description>
   <language>zh-TW</language>
-  <lastBuildDate>Tue, 01 Dec 2026 05:23:21 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:48:38 +0000</lastBuildDate>
   <ttl>180</ttl>
-  <item>
-    <title>【課程】115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會</title>
-    <link>https://www.sem.org.tw/Activity/A/Details/33322</link>
-    <guid>https://www.sem.org.tw/Activity/A/Details/33322</guid>
-    <pubDate>2026-12-01</pubDate>
-    <category>台灣急診醫學會 - 台灣學會</category>
-    <description>【課程】115年住院醫師初階災難訓練課程(北區)【線上+實體】 社團法人台灣急診醫學會（來源：台灣急診醫學會）</description>
-  </item>
   <item>
     <title>【課程】看見逆境，接住兒少 台灣兒童急診醫學會、台灣兒虐防治暨兒少保護協會、長庚醫療財團法人嘉義長庚紀念醫院</title>
     <link>https://www.sem.org.tw/Activity/B/Details/33504</link>
@@ -46,6 +38,14 @@
     <pubDate>2026-12-12</pubDate>
     <category>台灣急診醫學會 - 台灣學會</category>
     <description>【課程】高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
+    <title>【課程】急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33530</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33530</guid>
+    <pubDate>2026-12-18</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】急診基礎超音波訓練課程 衛生福利部雙和醫院(委託臺北醫學大學興建經營)（來源：台灣急診醫學會）</description>
   </item>
   <item>
     <title>【課程】JCMIT 2026 國際醫學資訊聯合研討會</title>
@@ -208,6 +208,14 @@
     <description>【消息】115年急診超音波相關課程排程表 (115.11.26更新)（來源：台灣急診醫學會）</description>
   </item>
   <item>
+    <title>【消息】115年精進外科系醫師醫療韌性訓練計畫，將於9月~12月辦理六場課程...</title>
+    <link>http://www.trauma.org.tw/news/index.asp?/73.html</link>
+    <guid>http://www.trauma.org.tw/news/index.asp?/73.html</guid>
+    <pubDate>None</pubDate>
+    <category>台灣外傷醫學會 - 台灣學會</category>
+    <description>【消息】115年精進外科系醫師醫療韌性訓練計畫，將於9月~12月辦理六場課程...（來源：台灣外傷醫學會）</description>
+  </item>
+  <item>
     <title>【消息】【ATLS課表公告】115年第16梯次ATLS再認證課程（台北馬偕紀念醫院）...</title>
     <link>http://www.trauma.org.tw/news/index.asp?/96.html</link>
     <guid>http://www.trauma.org.tw/news/index.asp?/96.html</guid>
@@ -238,14 +246,6 @@
     <pubDate>None</pubDate>
     <category>台灣外傷醫學會 - 台灣學會</category>
     <description>【消息】【甄審資訊】115年專科醫師甄審筆試地點公告...（來源：台灣外傷醫學會）</description>
-  </item>
-  <item>
-    <title>【消息】【論文邀稿資訊】116年年會暨學術演講會邀稿，敬請全體會員踴躍投稿（投稿截止時間延至115年10月30日23:59:59截止）...</title>
-    <link>http://www.trauma.org.tw/news/index.asp?/82.html</link>
-    <guid>http://www.trauma.org.tw/news/index.asp?/82.html</guid>
-    <pubDate>None</pubDate>
-    <category>台灣外傷醫學會 - 台灣學會</category>
-    <description>【消息】【論文邀稿資訊】116年年會暨學術演講會邀稿，敬請全體會員踴躍投稿（投稿截止時間延至115年10月30日23:59:59截止）...（來源：台灣外傷醫學會）</description>
   </item>
   <item>
     <title>【消息】本學會災難醫學專科甄審辦法 🔗</title>
