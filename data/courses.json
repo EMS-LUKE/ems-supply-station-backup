@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T01:23:45.230600+00:00",
-  "count": 190,
-  "course_count": 81,
-  "news_count": 109,
+  "updated": "2026-12-04T03:48:15.065709+00:00",
+  "count": 197,
+  "course_count": 82,
+  "news_count": 115,
   "items": [
     {
       "id": "f8f5f26662b7",
@@ -255,6 +255,16 @@
       "url": "https://www.sem.org.tw/News/11/Details/1307"
     },
     {
+      "id": "ca8623db8668",
+      "title": "公告《台灣高血鉀急性處置專家聯合共識》公開徵詢意見",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1691"
+    },
+    {
       "id": "0236e4bc4186",
       "title": "115年精進外科系醫師醫療韌性訓練計畫，將於9月~12月辦理六場課程...",
       "source": "台灣外傷醫學會",
@@ -325,8 +335,8 @@
       "url": "https://forms.gle/wRpfnT6FwUaPYZ7j8"
     },
     {
-      "id": "cae6676fce4b",
-      "title": "理監事會\u0000及秘書處",
+      "id": "75b24c5b342a",
+      "title": "理監事會及秘書處",
       "source": "台灣緊急救護醫療指導醫師學會",
       "cat": "台灣學會",
       "type": "news",
@@ -485,6 +495,16 @@
       "url": "https://www.medinfo.org.tw"
     },
     {
+      "id": "9a0839e960e5",
+      "title": "2026下半年醫學資訊管理師/分析師成績公告，詳附件。",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
       "id": "4a34d6b45756",
       "title": "2026下半年醫學資訊管理師/分析師檢定考試題目暨答案公告",
       "source": "台灣醫學資訊學會",
@@ -513,6 +533,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.medinfo.org.tw"
+    },
+    {
+      "id": "aaea522b8f10",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261203.pdf"
     },
     {
       "id": "e4aa49328311",
@@ -1495,6 +1525,46 @@
       "url": "https://www.foamfrat.com/shop-merch"
     },
     {
+      "id": "70d34a5fccd1",
+      "title": "JOIN TODAY",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
+    },
+    {
+      "id": "0698483439b7",
+      "title": "Enroll for free",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/enroll/3262146"
+    },
+    {
+      "id": "a56497f44850",
+      "title": "View more courses",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/collections"
+    },
+    {
+      "id": "222cb12ad6aa",
+      "title": "Join Today!",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
+    },
+    {
       "id": "17fc455f2e13",
       "title": "Committee for TacticalEmergency Casualty Care C-TECC",
       "source": "C-TECC",
@@ -1812,7 +1882,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=2701958a3&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1822,7 +1892,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=2701958a3&_ss=r"
     },
     {
       "id": "ad37ec9e265d",
@@ -1832,7 +1902,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=2701958a3&_ss=r"
     },
     {
       "id": "150baf1a6b28",
@@ -1842,7 +1912,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=2701958a3&_ss=r"
     },
     {
       "id": "94c241ff3438",
@@ -1852,7 +1922,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=93f850b95&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=2701958a3&_ss=r"
     },
     {
       "id": "715383a36e2a",
