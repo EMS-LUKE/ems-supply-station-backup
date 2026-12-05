@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:59:36.176483+00:00",
+  "updated": "2026-12-05T22:10:29.755492+00:00",
   "count": 193,
   "course_count": 82,
   "news_count": 111,
@@ -335,8 +335,8 @@
       "url": "https://forms.gle/wRpfnT6FwUaPYZ7j8"
     },
     {
-      "id": "75b24c5b342a",
-      "title": "理監事會及秘書處",
+      "id": "cae6676fce4b",
+      "title": "理監事會\u0000及秘書處",
       "source": "台灣緊急救護醫療指導醫師學會",
       "cat": "台灣學會",
       "type": "news",
@@ -1842,7 +1842,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=5f7722985&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=d3d5e11b3&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1852,7 +1852,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=5f7722985&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=d3d5e11b3&_ss=r"
     },
     {
       "id": "ad37ec9e265d",
@@ -1862,7 +1862,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=5f7722985&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=d3d5e11b3&_ss=r"
     },
     {
       "id": "150baf1a6b28",
@@ -1872,7 +1872,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=5f7722985&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=d3d5e11b3&_ss=r"
     },
     {
       "id": "94c241ff3438",
@@ -1882,7 +1882,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=5f7722985&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=d3d5e11b3&_ss=r"
     },
     {
       "id": "715383a36e2a",
