@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:00:02.745678+00:00",
+  "updated": "2026-12-06T14:58:17.854885+00:00",
   "count": 193,
   "course_count": 82,
   "news_count": 111,
@@ -1842,7 +1842,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=17a9d4fa6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=b71fe83ea&_ss=r"
+    },
+    {
+      "id": "b19e6d367f80",
+      "title": "Saline Lock Kit",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=b71fe83ea&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1852,37 +1862,27 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=2&_sid=17a9d4fa6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=b71fe83ea&_ss=r"
     },
     {
-      "id": "ad37ec9e265d",
-      "title": "Low Titer O Whole Blood Kit - LTOWB",
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=3&_sid=17a9d4fa6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=b71fe83ea&_ss=r"
     },
     {
-      "id": "150baf1a6b28",
-      "title": "Low Titer O Whole Blood Administration Set - LTOWB-V",
+      "id": "fa326e4ad970",
+      "title": "Trauma Kit NOW! Medium Trauma Pouch – Empty",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-administration-set-ltowb-v?_pos=4&_sid=17a9d4fa6&_ss=r"
-    },
-    {
-      "id": "94c241ff3438",
-      "title": "Low Titer O Whole Blood Collection Set - LTOWB-V",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-collection-set-ltowb-v?_pos=5&_sid=17a9d4fa6&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=b71fe83ea&_ss=r"
     },
     {
       "id": "715383a36e2a",
