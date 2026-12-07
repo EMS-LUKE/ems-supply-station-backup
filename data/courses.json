@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T22:14:31.097119+00:00",
-  "count": 193,
+  "updated": "2026-12-07T05:23:59.698161+00:00",
+  "count": 194,
   "course_count": 82,
-  "news_count": 111,
+  "news_count": 112,
   "items": [
     {
       "id": "7ea067dd1126",
@@ -705,16 +705,6 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1099.html"
     },
     {
-      "id": "c0ae0ce79635",
-      "title": "11/8 冬季研討會報到須知與時間提醒",
-      "source": "台灣麻醉專科護理學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tana.org.tw/news/news_info.asp?/1097.html"
-    },
-    {
       "id": "97b637156841",
       "title": "116年北區學術研討會",
       "source": "台灣麻醉專科護理學會",
@@ -725,6 +715,16 @@
       "url": "https://www.tana.org.tw/news/learn_info.asp?/801.html"
     },
     {
+      "id": "4a249f5358dd",
+      "title": "115年冬季麻醉專科護理師學術研討會",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/learn_info.asp?/799.html"
+    },
+    {
       "id": "7f4077aab8c4",
       "title": "國際麻醉護士協會IFNA標準規範",
       "source": "台灣麻醉專科護理學會",
@@ -733,6 +733,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/files/reg/IFNA.pdf"
+    },
+    {
+      "id": "346c4d8d2e82",
+      "title": "麻醉專科護理師證書更新（換證）作業~~~非常重要",
+      "source": "台灣麻醉專科護理學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tana.org.tw/news/news_info.asp?/1102.html"
     },
     {
       "id": "10f1f343f668",
@@ -1842,7 +1852,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1852,7 +1862,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1862,7 +1872,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -1872,7 +1882,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "fa326e4ad970",
@@ -1882,7 +1892,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=eb0cb4f42&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=e28cccb75&_ss=r"
     },
     {
       "id": "715383a36e2a",
