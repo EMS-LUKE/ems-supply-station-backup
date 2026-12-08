@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T18:00:18.875903+00:00",
-  "count": 187,
-  "course_count": 80,
+  "updated": "2026-12-08T05:59:45.418787+00:00",
+  "count": 185,
+  "course_count": 78,
   "news_count": 107,
   "items": [
     {
@@ -113,16 +113,6 @@
       "date": "2027-02-26",
       "deadline": "2027-02-26",
       "url": "https://www.sem.org.tw/Activity/A/Details/33524"
-    },
-    {
-      "id": "5c699a656357",
-      "title": "【ED Transforming！急診智慧轉型研討會】—台灣急診管理學會第六屆第一次會員大會暨學術研討會",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-09-08",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/10/Details/1646"
     },
     {
       "id": "ac6ac8b858dd",
@@ -507,16 +497,6 @@
     {
       "id": "9c1b6c4691ec",
       "title": "2026下半年醫資管理師/分析師檢定考場公告，請見附件。",
-      "source": "台灣醫學資訊學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.medinfo.org.tw"
-    },
-    {
-      "id": "a6f354046363",
-      "title": "【代轉】誠摯邀請參加10/16(五)2026台灣健康大數據整合服務平台年會 - 推動可信任研究環境：從原則走向可落實的信任機制，歡迎踴躍報名參加！",
       "source": "台灣醫學資訊學會",
       "cat": "台灣學會",
       "type": "news",
@@ -1105,46 +1085,6 @@
       "url": "https://www.ntuh.gov.tw/ntuh/News.action?q_type=-1&q_itemCode=18247"
     },
     {
-      "id": "06ae84792eef",
-      "title": "四種語言的急救課｜2026 救護週東協廣場場次活動紀錄",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-asean-square/"
-    },
-    {
-      "id": "e0853b7295cb",
-      "title": "2026 救在當下・臺中快閃 CPR｜四場活動圓滿落幕",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-four-events/"
-    },
-    {
-      "id": "38c215d8bf19",
-      "title": "聽見AED 臉書動態",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
-    },
-    {
-      "id": "b2b1efb0088b",
-      "title": "裝了 AED，不代表救得到人｜四篇台灣研究站上 EMS Asia，拿下兩座獎",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/emson-advocacy/ems-asia-2026-four-studies/"
-    },
-    {
       "id": "b22c2e9061fd",
       "title": "Contact ITLS",
       "source": "ITLS",
@@ -1555,6 +1495,46 @@
       "url": "https://www.c-tecc.org/index.php/news/ctecc-britma-partnership"
     },
     {
+      "id": "fe9e49751244",
+      "title": "info@cbrnprofessionals.com",
+      "source": "CBRN Professionals",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "mailto:info@cbrnprofessionals.com"
+    },
+    {
+      "id": "88a83b47cbaa",
+      "title": "CBRN Corner",
+      "source": "CBRN Professionals",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://cbrnprofessionals.com/cbrn-corner/"
+    },
+    {
+      "id": "4fa62a7cd115",
+      "title": "CBRN Reference Material",
+      "source": "CBRN Professionals",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://cbrnprofessionals.com/cbrn-references/"
+    },
+    {
+      "id": "e9b634e786cc",
+      "title": "CBRN Resource Links",
+      "source": "CBRN Professionals",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://cbrnprofessionals.com/cbrn-resource-links/"
+    },
+    {
       "id": "48c630a34218",
       "title": "CTOMS Academy Online Training Online Training",
       "source": "CTOMS",
@@ -1782,7 +1762,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=24104e474&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1792,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=24104e474&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1802,7 +1782,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=24104e474&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -1812,7 +1792,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=24104e474&_ss=r"
     },
     {
       "id": "fa326e4ad970",
@@ -1822,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=217642081&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/blue-force-gear-trauma-kit-now-medium-pouch?_pos=5&_sid=24104e474&_ss=r"
     },
     {
       "id": "715383a36e2a",
