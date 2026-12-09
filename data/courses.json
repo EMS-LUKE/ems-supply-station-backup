@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-09T03:07:42.376580+00:00",
-  "count": 185,
-  "course_count": 78,
-  "news_count": 107,
+  "updated": "2026-12-09T19:47:16.891493+00:00",
+  "count": 194,
+  "course_count": 80,
+  "news_count": 114,
   "items": [
+    {
+      "id": "9c9178b84474",
+      "title": "116年臨床毒藥物專科醫師訓練計畫招生公告",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-09",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1695"
+    },
     {
       "id": "0695c9fdee04",
       "title": "外傷繼續教育課程 急重症醫療中心與急診科",
@@ -1085,6 +1095,46 @@
       "url": "https://www.ntuh.gov.tw/ntuh/News.action?q_type=-1&q_itemCode=18247"
     },
     {
+      "id": "06ae84792eef",
+      "title": "四種語言的急救課｜2026 救護週東協廣場場次活動紀錄",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-asean-square/"
+    },
+    {
+      "id": "e0853b7295cb",
+      "title": "2026 救在當下・臺中快閃 CPR｜四場活動圓滿落幕",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-four-events/"
+    },
+    {
+      "id": "38c215d8bf19",
+      "title": "聽見AED 臉書動態",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
+    },
+    {
+      "id": "b2b1efb0088b",
+      "title": "裝了 AED，不代表救得到人｜四篇台灣研究站上 EMS Asia，拿下兩座獎",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/emson-advocacy/ems-asia-2026-four-studies/"
+    },
+    {
       "id": "b22c2e9061fd",
       "title": "Contact ITLS",
       "source": "ITLS",
@@ -1445,6 +1495,46 @@
       "url": "https://www.foamfrat.com/shop-merch"
     },
     {
+      "id": "70d34a5fccd1",
+      "title": "JOIN TODAY",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
+    },
+    {
+      "id": "0698483439b7",
+      "title": "Enroll for free",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/enroll/3262146"
+    },
+    {
+      "id": "a56497f44850",
+      "title": "View more courses",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/collections"
+    },
+    {
+      "id": "222cb12ad6aa",
+      "title": "Join Today!",
+      "source": "The Medical Lounge",
+      "cat": "資料庫/媒體",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
+    },
+    {
       "id": "17fc455f2e13",
       "title": "Committee for TacticalEmergency Casualty Care C-TECC",
       "source": "C-TECC",
@@ -1762,7 +1852,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=91a29ac87&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=ad44bc855&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1772,7 +1862,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=91a29ac87&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=ad44bc855&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1782,7 +1872,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=91a29ac87&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=ad44bc855&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1792,7 +1882,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=91a29ac87&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=ad44bc855&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1802,7 +1892,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=91a29ac87&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=ad44bc855&_ss=r"
     },
     {
       "id": "715383a36e2a",
