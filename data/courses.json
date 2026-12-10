@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-09T19:47:16.891493+00:00",
-  "count": 194,
-  "course_count": 80,
-  "news_count": 114,
+  "updated": "2026-12-10T09:11:46.668568+00:00",
+  "count": 186,
+  "course_count": 74,
+  "news_count": 112,
   "items": [
-    {
-      "id": "9c9178b84474",
-      "title": "116年臨床毒藥物專科醫師訓練計畫招生公告",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-12-09",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/11/Details/1695"
-    },
     {
       "id": "0695c9fdee04",
       "title": "外傷繼續教育課程 急重症醫療中心與急診科",
@@ -255,6 +245,16 @@
       "url": "https://www.sem.org.tw/News/11/Details/1691"
     },
     {
+      "id": "9c9178b84474",
+      "title": "116年臨床毒藥物專科醫師訓練計畫招生公告",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-09",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1695"
+    },
+    {
       "id": "0236e4bc4186",
       "title": "115年精進外科系醫師醫療韌性訓練計畫，將於9月~12月辦理六場課程...",
       "source": "台灣外傷醫學會",
@@ -263,6 +263,26 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/news/index.asp?/73.html"
+    },
+    {
+      "id": "c63b489c6ca5",
+      "title": "【甄審資訊】115年外傷專科醫師甄審口試資訊...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/98.html"
+    },
+    {
+      "id": "de9793159152",
+      "title": "【甄審資訊】115年外傷專科醫師甄審筆試結果公告...",
+      "source": "台灣外傷醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "http://www.trauma.org.tw/news/index.asp?/97.html"
     },
     {
       "id": "756917ce00ef",
@@ -283,26 +303,6 @@
       "date": null,
       "deadline": null,
       "url": "http://www.trauma.org.tw/news/index.asp?/94.html"
-    },
-    {
-      "id": "5132f2172238",
-      "title": "【甄審資訊】115年專科醫師甄審筆試地點公告...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/88.html"
-    },
-    {
-      "id": "ec8bf62e3318",
-      "title": "【論文邀稿資訊】116年年會暨學術演講會邀稿，敬請全體會員踴躍投稿（投稿截止時間延至115年10月30日23:59:59截止）...",
-      "source": "台灣外傷醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "http://www.trauma.org.tw/news/index.asp?/82.html"
     },
     {
       "id": "86005a8326cc",
@@ -545,16 +545,6 @@
       "url": "https://www.burn.org.tw/index.php/news/25-the-project/308-2026"
     },
     {
-      "id": "fb38c785d1dd",
-      "title": "【課程訊息】2026年Woundexpert ICW國際傷口師認證課程：台中場(中山醫)",
-      "source": "臺灣燒傷暨傷口照護學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.burn.org.tw/index.php/news/25-the-project/306-2026woundexpert-icw-"
-    },
-    {
       "id": "2074c2677272",
       "title": "本會學術活動 2026",
       "source": "台灣呼吸道處理醫學會",
@@ -725,14 +715,14 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1102.html"
     },
     {
-      "id": "10f1f343f668",
-      "title": "116年學術論文發表徵稿暨海報競賽公告",
+      "id": "5fd26b0d2f8f",
+      "title": "台灣麻醉專科護理學會 祝大家聖誕快樂",
       "source": "台灣麻醉專科護理學會",
       "cat": "台灣學會",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tana.org.tw/news/news_info.asp?/1098.html"
+      "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
     },
     {
       "id": "5bfcff8d3c72",
@@ -1013,86 +1003,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.anne.educationcampus.html"
-    },
-    {
-      "id": "1a7323e30be9",
-      "title": "2026母親節節慶關懷系列活動",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw"
-    },
-    {
-      "id": "9fdb080fb678",
-      "title": "2026兒童節節慶關懷系列活動",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw"
-    },
-    {
-      "id": "79f4d8162d0b",
-      "title": "2025兒童醫院聖誕節慶活動",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw"
-    },
-    {
-      "id": "d3d7c492f977",
-      "title": "健康線上影音課程-115/12/04 動得好，長更高！青少年運動傷害與過度使用防護指南",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1085"
-    },
-    {
-      "id": "ed2ee3e5b76a",
-      "title": "「聽那裡說故事！」候診區說故事活動開跑囉！",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=771"
-    },
-    {
-      "id": "5fe5f71089fa",
-      "title": "【家庭資源中心開館公告】",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1080"
-    },
-    {
-      "id": "ed1866c01f90",
-      "title": "【家庭資源中心閉館公告】",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1063"
-    },
-    {
-      "id": "9b54876f3cd3",
-      "title": "115年農曆春節本院服務公告",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.ntuh.gov.tw/ntuh/News.action?q_type=-1&q_itemCode=18247"
     },
     {
       "id": "06ae84792eef",
@@ -1495,46 +1405,6 @@
       "url": "https://www.foamfrat.com/shop-merch"
     },
     {
-      "id": "70d34a5fccd1",
-      "title": "JOIN TODAY",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
-      "id": "0698483439b7",
-      "title": "Enroll for free",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/enroll/3262146"
-    },
-    {
-      "id": "a56497f44850",
-      "title": "View more courses",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/collections"
-    },
-    {
-      "id": "222cb12ad6aa",
-      "title": "Join Today!",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
       "id": "17fc455f2e13",
       "title": "Committee for TacticalEmergency Casualty Care C-TECC",
       "source": "C-TECC",
@@ -1852,7 +1722,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=ad44bc855&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=2b7786511&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1862,17 +1732,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=ad44bc855&_ss=r"
-    },
-    {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=ad44bc855&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=2b7786511&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1882,7 +1742,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=ad44bc855&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=2b7786511&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1892,7 +1752,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=ad44bc855&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=2b7786511&_ss=r"
+    },
+    {
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=2b7786511&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -1943,6 +1813,56 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tacmedsolutions.com/blogs/news/matti-the-new-female-trauma-patient-simulator"
+    },
+    {
+      "id": "a9fa21e4e2bc",
+      "title": "Geriatric trauma care: What you need to know",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005135~geriatric-trauma-care-what-you-need-to-know"
+    },
+    {
+      "id": "85776a5d499b",
+      "title": "Complications of angioembolization in trauma: What you need to know",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005145~complications-of-angioembolization-in-trauma-what-you-need"
+    },
+    {
+      "id": "127c86dffe5c",
+      "title": "Health care costs after operative versus nonoperative appendicitis management utilizing an administrative claims database",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005082~health-care-costs-after-operative-versus-nonoperative"
+    },
+    {
+      "id": "62683cfe9b0c",
+      "title": "Impact of utilization of temporary vascular shunts on outcomes in traumatic peripheral artery repairs: An 11-year review of the PROOVIT registry",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005116~impact-of-utilization-of-temporary-vascular-shunts-on"
+    },
+    {
+      "id": "bd7b86482235",
+      "title": "Trends in length-of-stay per total body surface area burn in pediatric patients: A report from the pediatric injury and quality improvement collaborative",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
     }
   ]
 }
