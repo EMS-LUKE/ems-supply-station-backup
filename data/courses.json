@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-11T22:44:35.779731+00:00",
+  "updated": "2026-12-12T13:05:40.449992+00:00",
   "count": 187,
-  "course_count": 78,
-  "news_count": 109,
+  "course_count": 77,
+  "news_count": 110,
   "items": [
     {
-      "id": "8f8880db531c",
-      "title": "高級心臟救命術（ACLS) 員榮醫療社團法人員榮醫院員生院區",
+      "id": "ad6cdb86d9c8",
+      "title": "戰傷醫學暨急救站人員教育訓練工作坊 台北市立聯合醫院和平婦幼院區急診科",
       "source": "台灣急診醫學會",
       "cat": "台灣學會",
       "type": "course",
       "date": "2026-12-12",
-      "deadline": "2026-11-01",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33507"
+      "deadline": "2026-12-12",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33525"
     },
     {
       "id": "62570103abc2",
@@ -223,16 +223,6 @@
       "date": "2026-12-10",
       "deadline": "2026-12-10",
       "url": "https://www.sem.org.tw/Activity/B/Details/33503"
-    },
-    {
-      "id": "a0246da40c0f",
-      "title": "115年下半年高雄榮民總醫院內科部總查房暨臨床病理討論會 高雄榮民總醫院內科部",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": "2026-12-10",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33491"
     },
     {
       "id": "0236e4bc4186",
@@ -1515,46 +1505,6 @@
       "url": "https://www.c-tecc.org/index.php/news/ctecc-britma-partnership"
     },
     {
-      "id": "fe9e49751244",
-      "title": "info@cbrnprofessionals.com",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "mailto:info@cbrnprofessionals.com"
-    },
-    {
-      "id": "88a83b47cbaa",
-      "title": "CBRN Corner",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://cbrnprofessionals.com/cbrn-corner/"
-    },
-    {
-      "id": "4fa62a7cd115",
-      "title": "CBRN Reference Material",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://cbrnprofessionals.com/cbrn-references/"
-    },
-    {
-      "id": "e9b634e786cc",
-      "title": "CBRN Resource Links",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://cbrnprofessionals.com/cbrn-resource-links/"
-    },
-    {
       "id": "48c630a34218",
       "title": "CTOMS Academy Online Training Online Training",
       "source": "CTOMS",
@@ -1782,7 +1732,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=7465fd28e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=62d4d528c&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1792,7 +1742,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=7465fd28e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=62d4d528c&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1802,7 +1752,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=7465fd28e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=62d4d528c&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1812,7 +1762,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=7465fd28e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=62d4d528c&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -1822,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=7465fd28e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=62d4d528c&_ss=r"
     },
     {
       "id": "715383a36e2a",
@@ -1873,6 +1823,56 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tacmedsolutions.com/blogs/news/matti-the-new-female-trauma-patient-simulator"
+    },
+    {
+      "id": "a9fa21e4e2bc",
+      "title": "Geriatric trauma care: What you need to know",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005135~geriatric-trauma-care-what-you-need-to-know"
+    },
+    {
+      "id": "85776a5d499b",
+      "title": "Complications of angioembolization in trauma: What you need to know",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005145~complications-of-angioembolization-in-trauma-what-you-need"
+    },
+    {
+      "id": "127c86dffe5c",
+      "title": "Health care costs after operative versus nonoperative appendicitis management utilizing an administrative claims database",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005082~health-care-costs-after-operative-versus-nonoperative"
+    },
+    {
+      "id": "62683cfe9b0c",
+      "title": "Impact of utilization of temporary vascular shunts on outcomes in traumatic peripheral artery repairs: An 11-year review of the PROOVIT registry",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005116~impact-of-utilization-of-temporary-vascular-shunts-on"
+    },
+    {
+      "id": "bd7b86482235",
+      "title": "Trends in length-of-stay per total body surface area burn in pediatric patients: A report from the pediatric injury and quality improvement collaborative",
+      "source": "JTACS",
+      "cat": "國際期刊/組織",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ovid.com/jnls/jtrauma/fulltext/10.1097/ta.0000000000005043~trends-in-length-of-stay-per-total-body-surface-area-burn-in"
     }
   ]
 }
