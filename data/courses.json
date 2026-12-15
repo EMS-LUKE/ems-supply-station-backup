@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-14T09:19:40.051573+00:00",
-  "count": 189,
+  "updated": "2026-12-15T09:14:33.109839+00:00",
+  "count": 186,
   "course_count": 76,
-  "news_count": 113,
+  "news_count": 110,
   "items": [
+    {
+      "id": "3e493e592311",
+      "title": "從全人醫療談全人照護教學 嘉義基督教醫院",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-15",
+      "deadline": "2026-12-15",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33544"
+    },
     {
       "id": "62570103abc2",
       "title": "JCMIT 2026 國際醫學資訊聯合研討會",
@@ -493,16 +503,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf"
-    },
-    {
-      "id": "ea8224f1c0a7",
-      "title": "推動學術與實務對話｜【研討會轉知】2026第二屆大林慈濟醫院整形外科國際研討會",
-      "source": "臺灣燒傷暨傷口照護學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.burn.org.tw/index.php/news/25-the-project/308-2026"
     },
     {
       "id": "2074c2677272",
@@ -1065,6 +1065,26 @@
       "url": "https://www.hear-aed.com.tw/news/event-news/emsweek-2026-four-events/"
     },
     {
+      "id": "2369c388eeb7",
+      "title": "聽見AED｜系統與官網資安更新說明】",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e8%81%bd%e8%a6%8baed%ef%bd%9c%e7%b3%bb%e7%b5%b1%e8%88%87%e5%ae%98%e7%b6%b2%e8%b3%87%e5%ae%89%e6%9b%b4%e6%96%b0%e8%aa%aa%e6%98%8e%e3%80%91/"
+    },
+    {
+      "id": "701fdeb78a5a",
+      "title": "聽見AED｜2026年10月、11月到場成果出爐】",
+      "source": "臺灣愛陌生安全推廣協會",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e8%81%bd%e8%a6%8baed%ef%bd%9c2026%e5%b9%b410%e6%9c%88%e3%80%8111%e6%9c%88%e5%88%b0%e5%a0%b4%e6%88%90%e6%9e%9c%e5%87%ba%e7%88%90%e3%80%91/"
+    },
+    {
       "id": "38c215d8bf19",
       "title": "聽見AED 臉書動態",
       "source": "臺灣愛陌生安全推廣協會",
@@ -1073,16 +1093,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
-    },
-    {
-      "id": "b2b1efb0088b",
-      "title": "裝了 AED，不代表救得到人｜四篇台灣研究站上 EMS Asia，拿下兩座獎",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/emson-advocacy/ems-asia-2026-four-studies/"
     },
     {
       "id": "b22c2e9061fd",
@@ -1445,46 +1455,6 @@
       "url": "https://www.foamfrat.com/shop-merch"
     },
     {
-      "id": "70d34a5fccd1",
-      "title": "JOIN TODAY",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
-      "id": "0698483439b7",
-      "title": "Enroll for free",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/enroll/3262146"
-    },
-    {
-      "id": "a56497f44850",
-      "title": "View more courses",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/collections"
-    },
-    {
-      "id": "222cb12ad6aa",
-      "title": "Join Today!",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
       "id": "17fc455f2e13",
       "title": "Committee for TacticalEmergency Casualty Care C-TECC",
       "source": "C-TECC",
@@ -1802,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=ab5fed59e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=af9d5c3c5&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1812,7 +1782,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=ab5fed59e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=af9d5c3c5&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1822,7 +1792,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=ab5fed59e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=af9d5c3c5&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1832,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=ab5fed59e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=af9d5c3c5&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1842,7 +1812,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=ab5fed59e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=af9d5c3c5&_ss=r"
     },
     {
       "id": "715383a36e2a",
