@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-15T09:14:33.109839+00:00",
-  "count": 186,
+  "updated": "2026-12-16T05:28:40.123776+00:00",
+  "count": 182,
   "course_count": 76,
-  "news_count": 110,
+  "news_count": 106,
   "items": [
-    {
-      "id": "3e493e592311",
-      "title": "從全人醫療談全人照護教學 嘉義基督教醫院",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-15",
-      "deadline": "2026-12-15",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33544"
-    },
     {
       "id": "62570103abc2",
       "title": "JCMIT 2026 國際醫學資訊聯合研討會",
@@ -223,6 +213,16 @@
       "date": "2026-12-10",
       "deadline": "2026-12-10",
       "url": "https://www.sem.org.tw/Activity/B/Details/33503"
+    },
+    {
+      "id": "3e493e592311",
+      "title": "從全人醫療談全人照護教學 嘉義基督教醫院",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-15",
+      "deadline": "2026-12-15",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33544"
     },
     {
       "id": "0236e4bc4186",
@@ -445,46 +445,6 @@
       "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=106"
     },
     {
-      "id": "fbce3e42c088",
-      "title": "訂購《醫療資訊雜誌》價格調漲公告！",
-      "source": "台灣醫學資訊學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.medinfo.org.tw"
-    },
-    {
-      "id": "9a0839e960e5",
-      "title": "2026下半年醫學資訊管理師/分析師成績公告，詳附件。",
-      "source": "台灣醫學資訊學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.medinfo.org.tw"
-    },
-    {
-      "id": "4a34d6b45756",
-      "title": "2026下半年醫學資訊管理師/分析師檢定考試題目暨答案公告",
-      "source": "台灣醫學資訊學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.medinfo.org.tw"
-    },
-    {
-      "id": "9c1b6c4691ec",
-      "title": "2026下半年醫資管理師/分析師檢定考場公告，請見附件。",
-      "source": "台灣醫學資訊學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.medinfo.org.tw"
-    },
-    {
       "id": "bd588bd49cc7",
       "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
       "source": "臺灣燒傷暨傷口照護學會",
@@ -665,8 +625,8 @@
       "url": "https://www.tana.org.tw/files/reg/IFNA.pdf"
     },
     {
-      "id": "346c4d8d2e82",
-      "title": "麻醉專科護理師證書更新（換證）作業~~~非常重要",
+      "id": "826fb7aad90a",
+      "title": "直播通知~麻醉專科護理師證書更新（換證）作業，要辦線上說明會喔~~~",
       "source": "台灣麻醉專科護理學會",
       "cat": "台灣學會",
       "type": "news",
@@ -1772,7 +1732,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=af9d5c3c5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=471f383d0&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1782,7 +1742,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=af9d5c3c5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=471f383d0&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1792,7 +1752,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=af9d5c3c5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=471f383d0&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1802,7 +1762,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=af9d5c3c5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=471f383d0&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1812,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=af9d5c3c5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=471f383d0&_ss=r"
     },
     {
       "id": "715383a36e2a",
