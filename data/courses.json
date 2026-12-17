@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:01:55.947126+00:00",
+  "updated": "2026-12-17T12:10:14.050979+00:00",
   "count": 188,
   "course_count": 75,
   "news_count": 113,
@@ -1785,14 +1785,24 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "40b63028b17c",
-      "title": "TacMed™ Field Blood Transfusion Kit",
+      "id": "6d97b963ef23",
+      "title": "Mini Trauma Aid Kit (Mini-TAK)",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/en-ca/products/tacmed-field-blood-transfusion-kit?_pos=1&_sid=b7b7f4829&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=da62c8256&_ss=r"
+    },
+    {
+      "id": "b19e6d367f80",
+      "title": "Saline Lock Kit",
+      "source": "Tactical Medicine Training & Equipment",
+      "cat": "戰術救護",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=da62c8256&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1802,37 +1812,27 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/en-ca/products/tacmed-pocket-medical?_pos=2&_sid=b7b7f4829&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=da62c8256&_ss=r"
     },
     {
-      "id": "219b7752061b",
-      "title": "Digital Blood Pressure Cuff",
+      "id": "d2c82641e992",
+      "title": "Medic Trauma Sheet Bag",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/en-ca/products/digital-blood-pressure-cuff?_pos=3&_sid=b7b7f4829&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=da62c8256&_ss=r"
     },
     {
-      "id": "25270ec14c56",
-      "title": "BloodBoxx™ Nesting Systems",
+      "id": "40b63028b17c",
+      "title": "TacMed™ Field Blood Transfusion Kit",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/en-ca/products/bloodboxx-nesting-systems?_pos=4&_sid=b7b7f4829&_ss=r"
-    },
-    {
-      "id": "e98a59a12ad9",
-      "title": "BloodBoxx™ EMS",
-      "source": "Tactical Medicine Training & Equipment",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.tactical-medicine.com/en-ca/products/bloodboxx%E2%84%A2-ems?_pos=5&_sid=b7b7f4829&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=da62c8256&_ss=r"
     },
     {
       "id": "715383a36e2a",
