@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T12:10:14.050979+00:00",
-  "count": 188,
-  "course_count": 75,
+  "updated": "2026-12-17T19:32:07.104272+00:00",
+  "count": 185,
+  "course_count": 72,
   "news_count": 113,
   "items": [
     {
@@ -1355,36 +1355,6 @@
       "url": "https://wms.org/summer27"
     },
     {
-      "id": "d7c182893afb",
-      "title": "Course Administration",
-      "source": "NAEMT",
-      "cat": "戰術救護",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.naemt.org/course-administration/course-administration-overview"
-    },
-    {
-      "id": "677d171a7468",
-      "title": "Authorized NAEMT Training Centers",
-      "source": "NAEMT",
-      "cat": "戰術救護",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.naemt.org/education/authorized-naemt-training-centers"
-    },
-    {
-      "id": "b635584cd2a0",
-      "title": "Locate a Course",
-      "source": "NAEMT",
-      "cat": "戰術救護",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.naemt.org/education/CourseDirectory"
-    },
-    {
       "id": "7923b2376245",
       "title": "PRODUCT GUIDE",
       "source": "EMS1",
@@ -1792,7 +1762,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=da62c8256&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=406e066b9&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1802,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=da62c8256&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=406e066b9&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1812,7 +1782,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=da62c8256&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=3&_sid=406e066b9&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -1822,7 +1792,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=da62c8256&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=4&_sid=406e066b9&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1832,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=da62c8256&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=5&_sid=406e066b9&_ss=r"
     },
     {
       "id": "715383a36e2a",
