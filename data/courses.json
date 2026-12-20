@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T08:57:29.746278+00:00",
-  "count": 187,
-  "course_count": 73,
-  "news_count": 114,
+  "updated": "2026-12-20T15:02:46.486579+00:00",
+  "count": 186,
+  "course_count": 74,
+  "news_count": 112,
   "items": [
     {
       "id": "f40e310127a9",
@@ -13,6 +13,16 @@
       "date": "2026-12-26",
       "deadline": null,
       "url": "https://www.sem.org.tw/Activity/B/Details/33508"
+    },
+    {
+      "id": "ab493659c5a7",
+      "title": "台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2026-12-29",
+      "deadline": "2026-12-29",
+      "url": "https://www.sem.org.tw/Activity/B/Details/33462"
     },
     {
       "id": "6db925e8affe",
@@ -673,26 +683,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
-    },
-    {
-      "id": "b098da9f2e27",
-      "title": "理事長的話",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/index.html"
-    },
-    {
-      "id": "b262c448b308",
-      "title": "本屆理監事",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/about3.html"
     },
     {
       "id": "5bfcff8d3c72",
@@ -1775,54 +1765,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "6d97b963ef23",
-      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "id": "25270ec14c56",
+      "title": "BloodBoxx™ Nesting Systems",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=c392fb381&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=992263317&_ss=r"
     },
     {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
+      "id": "e98a59a12ad9",
+      "title": "BloodBoxx™ EMS",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=c392fb381&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=992263317&_ss=r"
     },
     {
-      "id": "40b63028b17c",
-      "title": "TacMed™ Field Blood Transfusion Kit",
+      "id": "fe95ff73d75a",
+      "title": "Combat Application Tourniquet® (C-A-T®) Gen 7 - Genuine North American Rescue",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=c392fb381&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/combat-application-tourniquet-cat-tq-gen-7"
     },
     {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
+      "id": "097f24caabd3",
+      "title": "READY WRAP™ Pressure Wrap — 4 in. × 50 in.",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=c392fb381&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/ready-wrap"
     },
     {
-      "id": "d2c82641e992",
-      "title": "Medic Trauma Sheet Bag",
+      "id": "2b28b20e0e43",
+      "title": "SurSecur Nasopharyngeal Airway, – 28Fr",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=c392fb381&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/sursecur-nasopharyngeal-airway-28fr"
     },
     {
       "id": "715383a36e2a",

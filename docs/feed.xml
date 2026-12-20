@@ -5,7 +5,7 @@
   <link>https://emsipbyluke.netlify.app</link>
   <description>自動彙整台灣及國際急救相關單位課程與最新消息</description>
   <language>zh-TW</language>
-  <lastBuildDate>Sun, 20 Dec 2026 08:57:29 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 15:02:46 +0000</lastBuildDate>
   <ttl>180</ttl>
   <item>
     <title>【課程】急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區</title>
@@ -14,6 +14,14 @@
     <pubDate>2026-12-26</pubDate>
     <category>台灣急診醫學會 - 台灣學會</category>
     <description>【課程】急診外傷訓練(ETTC) 員榮醫療社團法人員榮醫院員生院區（來源：台灣急診醫學會）</description>
+  </item>
+  <item>
+    <title>【課程】台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院</title>
+    <link>https://www.sem.org.tw/Activity/B/Details/33462</link>
+    <guid>https://www.sem.org.tw/Activity/B/Details/33462</guid>
+    <pubDate>2026-12-29</pubDate>
+    <category>台灣急診醫學會 - 台灣學會</category>
+    <description>【課程】台南區急診轉診聯合病例討論會 國立成功大學醫學院附設醫院（來源：台灣急診醫學會）</description>
   </item>
   <item>
     <title>【課程】116年住院醫師緊急醫療系統訓練課程(北榮場)【線上+實體】 社團法人台灣急診醫學會</title>
@@ -478,14 +486,6 @@
     <pubDate>None</pubDate>
     <category>台灣麻醉專科護理學會 - 台灣學會</category>
     <description>【課程】雜誌通訊課程（來源：台灣麻醉專科護理學會）</description>
-  </item>
-  <item>
-    <title>【課程】線上影像學習課程</title>
-    <link>https://www.tana.org.tw/ecu/vedio_list.asp</link>
-    <guid>https://www.tana.org.tw/ecu/vedio_list.asp</guid>
-    <pubDate>None</pubDate>
-    <category>台灣麻醉專科護理學會 - 台灣學會</category>
-    <description>【課程】線上影像學習課程（來源：台灣麻醉專科護理學會）</description>
   </item>
 </channel>
 </rss>
