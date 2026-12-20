@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T02:58:43.208658+00:00",
-  "count": 188,
-  "course_count": 74,
+  "updated": "2026-12-20T08:57:29.746278+00:00",
+  "count": 187,
+  "course_count": 73,
   "news_count": 114,
   "items": [
     {
@@ -193,16 +193,6 @@
       "date": "2026-12-09",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1695"
-    },
-    {
-      "id": "0695c9fdee04",
-      "title": "外傷繼續教育課程 急重症醫療中心與急診科",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": "2026-12-10",
-      "deadline": "2026-12-10",
-      "url": "https://www.sem.org.tw/Activity/B/Details/33503"
     },
     {
       "id": "1c60c7b2f72f",
@@ -1792,7 +1782,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=c392fb381&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1802,7 +1792,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=c392fb381&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1812,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=c392fb381&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1822,7 +1812,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=c392fb381&_ss=r"
     },
     {
       "id": "d2c82641e992",
@@ -1832,7 +1822,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=a8e8cbe2c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/medic-trauma-sheet-bag?_pos=5&_sid=c392fb381&_ss=r"
     },
     {
       "id": "715383a36e2a",
