@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T19:09:15.473877+00:00",
-  "count": 186,
-  "course_count": 72,
-  "news_count": 114,
+  "updated": "2026-12-21T00:07:08.605363+00:00",
+  "count": 184,
+  "course_count": 73,
+  "news_count": 111,
   "items": [
     {
       "id": "f40e310127a9",
@@ -475,6 +475,26 @@
       "url": "https://www.medinfo.org.tw"
     },
     {
+      "id": "bd588bd49cc7",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf"
+    },
+    {
+      "id": "e4aa49328311",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf"
+    },
+    {
       "id": "2074c2677272",
       "title": "本會學術活動 2026",
       "source": "台灣呼吸道處理醫學會",
@@ -663,26 +683,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
-    },
-    {
-      "id": "b098da9f2e27",
-      "title": "理事長的話",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/index.html"
-    },
-    {
-      "id": "b262c448b308",
-      "title": "本屆理監事",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/about3.html"
     },
     {
       "id": "5bfcff8d3c72",
@@ -1675,26 +1675,6 @@
       "url": "https://jts.health.mil/index.cfm/CPGs/cpgs"
     },
     {
-      "id": "1d5a35aee639",
-      "title": "Future Training and Education Events",
-      "source": "SOMA",
-      "cat": "戰術救護",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://specialoperationsmedicine.org/future-training-and-education-events/"
-    },
-    {
-      "id": "6ae440c231a3",
-      "title": "Journal of Special Operations Medicine (JSOM)",
-      "source": "SOMA",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://specialoperationsmedicine.org/jsom/"
-    },
-    {
       "id": "be65025d0a69",
       "title": "Training Teams for Prolonged Care and Beyond By Ragged Edge Solutions",
       "source": "Next Generation Combat Medic",
@@ -1765,54 +1745,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "25270ec14c56",
-      "title": "BloodBoxx™ Nesting Systems",
+      "id": "1e000420a5ef",
+      "title": "llms.txt",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=8c7ca83b0&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/llms-txt?_pos=3&_sid=129767093&_ss=r"
     },
     {
-      "id": "e98a59a12ad9",
-      "title": "BloodBoxx™ EMS",
+      "id": "3062c033491d",
+      "title": "MED‑TAC International – AI Access and Content Usage Policy",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=8c7ca83b0&_ss=r"
+      "url": "https://www.tactical-medicine.com/pages/ai-policy?_pos=4&_sid=129767093&_ss=r"
     },
     {
-      "id": "fe95ff73d75a",
-      "title": "Combat Application Tourniquet® (C-A-T®) Gen 7 - Genuine North American Rescue",
+      "id": "3a27aec90ec0",
+      "title": "CritCases 6 – Airway Obstruction",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/combat-application-tourniquet-cat-tq-gen-7"
+      "url": "https://www.tactical-medicine.com/blogs/news/critcases-6-airway-obstruction?_pos=6&_sid=129767093&_ss=r"
     },
     {
-      "id": "097f24caabd3",
-      "title": "READY WRAP™ Pressure Wrap — 4 in. × 50 in.",
+      "id": "3d230bed28c2",
+      "title": "Global EM 4 Climate Change and the Impeding Impact on Emergency Medicine",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/ready-wrap"
+      "url": "https://www.tactical-medicine.com/blogs/news/global-em-4-climate-change-and-the-impeding-impact-on-emergency-medicine-1?_pos=7&_sid=129767093&_ss=r"
     },
     {
-      "id": "2b28b20e0e43",
-      "title": "SurSecur Nasopharyngeal Airway, – 28Fr",
+      "id": "07fddff4659c",
+      "title": "T & E Sample Product and Reviewer Request Policy",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/sursecur-nasopharyngeal-airway-28fr"
+      "url": "https://www.tactical-medicine.com/pages/t-e-sample-product-and-reviewer-request-policy?_pos=8&_sid=129767093&_ss=r"
     },
     {
       "id": "715383a36e2a",
