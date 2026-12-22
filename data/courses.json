@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T02:33:12.204774+00:00",
-  "count": 179,
-  "course_count": 62,
-  "news_count": 117,
+  "updated": "2026-12-22T09:46:45.290839+00:00",
+  "count": 181,
+  "course_count": 67,
+  "news_count": 114,
   "items": [
     {
       "id": "f40e310127a9",
@@ -73,6 +73,26 @@
       "date": "2027-02-26",
       "deadline": "2027-02-26",
       "url": "https://www.sem.org.tw/Activity/A/Details/33524"
+    },
+    {
+      "id": "615d5311fa70",
+      "title": "2027系統性文獻回顧與統合分析工作坊(春季班)─入門實作班｜從研究問題到森林圖",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-22",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list/view/91a3e2699f2334779f0e4db917535dbe"
+    },
+    {
+      "id": "36567ff0c6ba",
+      "title": "2027系統性文獻回顧與統合分析工作坊(春季班)─進階研習班｜從研究結果到可信證據",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-23",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list/view/d48a351c52be510af6b9e9b0fc466edb"
     },
     {
       "id": "afb12390577b",
@@ -475,26 +495,6 @@
       "url": "https://www.medinfo.org.tw"
     },
     {
-      "id": "bd588bd49cc7",
-      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
-      "source": "臺灣燒傷暨傷口照護學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf"
-    },
-    {
-      "id": "e4aa49328311",
-      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf",
-      "source": "臺灣燒傷暨傷口照護學會",
-      "cat": "台灣學會",
-      "type": "course",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf"
-    },
-    {
       "id": "2074c2677272",
       "title": "本會學術活動 2026",
       "source": "台灣呼吸道處理醫學會",
@@ -683,26 +683,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
-    },
-    {
-      "id": "b098da9f2e27",
-      "title": "理事長的話",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/index.html"
-    },
-    {
-      "id": "b262c448b308",
-      "title": "本屆理監事",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/about3.html"
     },
     {
       "id": "5bfcff8d3c72",
@@ -933,6 +913,86 @@
       "date": null,
       "deadline": null,
       "url": "https://www.anne.educationcampus.html"
+    },
+    {
+      "id": "1a7323e30be9",
+      "title": "2026母親節節慶關懷系列活動",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw"
+    },
+    {
+      "id": "9fdb080fb678",
+      "title": "2026兒童節節慶關懷系列活動",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw"
+    },
+    {
+      "id": "79f4d8162d0b",
+      "title": "2025兒童醫院聖誕節慶活動",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw"
+    },
+    {
+      "id": "bad8e31ab40e",
+      "title": "臺大醫院兒童醫院115年度聖誕節節慶系列活動",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1086"
+    },
+    {
+      "id": "d3d7c492f977",
+      "title": "健康線上影音課程-115/12/04 動得好，長更高！青少年運動傷害與過度使用防護指南",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1085"
+    },
+    {
+      "id": "5fe5f71089fa",
+      "title": "【家庭資源中心開館公告】",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1080"
+    },
+    {
+      "id": "ed1866c01f90",
+      "title": "【家庭資源中心閉館公告】",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/Activity.action?q_type=A01&q_itemCode=1063"
+    },
+    {
+      "id": "9b54876f3cd3",
+      "title": "115年農曆春節本院服務公告",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/ntuh/News.action?q_type=-1&q_itemCode=18247"
     },
     {
       "id": "13992081a2b3",
@@ -1345,46 +1405,6 @@
       "url": "https://www.foamfrat.com/shop-merch"
     },
     {
-      "id": "70d34a5fccd1",
-      "title": "JOIN TODAY",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
-      "id": "0698483439b7",
-      "title": "Enroll for free",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/enroll/3262146"
-    },
-    {
-      "id": "a56497f44850",
-      "title": "View more courses",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/collections"
-    },
-    {
-      "id": "222cb12ad6aa",
-      "title": "Join Today!",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
       "id": "17fc455f2e13",
       "title": "Committee for TacticalEmergency Casualty Care C-TECC",
       "source": "C-TECC",
@@ -1695,54 +1715,54 @@
       "url": "https://www.snakestaffsystems.com/product/quick-response-sling"
     },
     {
-      "id": "6d97b963ef23",
-      "title": "Mini Trauma Aid Kit (Mini-TAK)",
+      "id": "25270ec14c56",
+      "title": "BloodBoxx™ Nesting Systems",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=1&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=d877e52f1&_ss=r"
     },
     {
-      "id": "b19e6d367f80",
-      "title": "Saline Lock Kit",
+      "id": "e98a59a12ad9",
+      "title": "BloodBoxx™ EMS",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=2&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=d877e52f1&_ss=r"
     },
     {
-      "id": "40b63028b17c",
-      "title": "TacMed™ Field Blood Transfusion Kit",
+      "id": "fe95ff73d75a",
+      "title": "Combat Application Tourniquet® (C-A-T®) Gen 7 - Genuine North American Rescue",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=3&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/combat-application-tourniquet-cat-tq-gen-7"
     },
     {
-      "id": "4d680f23a2b4",
-      "title": "TacMed™ Pocket Medical",
+      "id": "097f24caabd3",
+      "title": "READY WRAP™ Pressure Wrap — 4 in. × 50 in.",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=4&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/ready-wrap"
     },
     {
-      "id": "ad37ec9e265d",
-      "title": "Low Titer O Whole Blood Kit - LTOWB",
+      "id": "2b28b20e0e43",
+      "title": "SurSecur Nasopharyngeal Airway, – 28Fr",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=5&_sid=143a78626&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/sursecur-nasopharyngeal-airway-28fr"
     },
     {
       "id": "715383a36e2a",
