@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T09:46:45.290839+00:00",
-  "count": 181,
-  "course_count": 67,
-  "news_count": 114,
+  "updated": "2026-12-22T18:35:40.251982+00:00",
+  "count": 185,
+  "course_count": 75,
+  "news_count": 110,
   "items": [
     {
       "id": "f40e310127a9",
@@ -83,6 +83,16 @@
       "date": "2027-05-22",
       "deadline": null,
       "url": "https://www.tebma.org.tw/event/list/view/91a3e2699f2334779f0e4db917535dbe"
+    },
+    {
+      "id": "c13a8f30da33",
+      "title": "2027系統性文獻回顧與統合分析工作坊(春季班)─完整研習班（雙日全程）｜讓研究有方法，讓證據有說服力",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-23",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list/view/79239077493d983cd80016f61d8ce2cf"
     },
     {
       "id": "36567ff0c6ba",
@@ -495,6 +505,26 @@
       "url": "https://www.medinfo.org.tw"
     },
     {
+      "id": "bd588bd49cc7",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf"
+    },
+    {
+      "id": "e4aa49328311",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf",
+      "source": "臺灣燒傷暨傷口照護學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程簡章(招生附件)_20261104.pdf"
+    },
+    {
       "id": "2074c2677272",
       "title": "本會學術活動 2026",
       "source": "台灣呼吸道處理醫學會",
@@ -813,6 +843,56 @@
       "date": null,
       "deadline": null,
       "url": "https://taiwanwma.org/activities?activity=3"
+    },
+    {
+      "id": "91790bdbec7d",
+      "title": "CPR+AED完整版3小時課程",
+      "source": "台灣運動安全暨急救技能推廣協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://reurl.cc/qa9KMn"
+    },
+    {
+      "id": "bf3f0e1ba292",
+      "title": "AED管理員4小時教育訓練",
+      "source": "台灣運動安全暨急救技能推廣協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://reurl.cc/p8qKQb"
+    },
+    {
+      "id": "e0f77ddf7472",
+      "title": "基本救命術指導員BLS-I課程",
+      "source": "台灣運動安全暨急救技能推廣協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://reurl.cc/DYNba5"
+    },
+    {
+      "id": "5bc9921519e2",
+      "title": "基本救命術BLS4小時課程",
+      "source": "台灣運動安全暨急救技能推廣協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://reurl.cc/MWYMnv"
+    },
+    {
+      "id": "a2470c9c35e4",
+      "title": "基本救命術BLS8小時課程",
+      "source": "台灣運動安全暨急救技能推廣協會",
+      "cat": "台灣協會",
+      "type": "course",
+      "date": null,
+      "deadline": null,
+      "url": "https://reurl.cc/EYqbOR"
     },
     {
       "id": "a8949ae88118",
@@ -1455,46 +1535,6 @@
       "url": "https://www.c-tecc.org/index.php/news/tecc-guidelines-amendments-dec2026"
     },
     {
-      "id": "fe9e49751244",
-      "title": "info@cbrnprofessionals.com",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "mailto:info@cbrnprofessionals.com"
-    },
-    {
-      "id": "88a83b47cbaa",
-      "title": "CBRN Corner",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://cbrnprofessionals.com/cbrn-corner/"
-    },
-    {
-      "id": "4fa62a7cd115",
-      "title": "CBRN Reference Material",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://cbrnprofessionals.com/cbrn-references/"
-    },
-    {
-      "id": "e9b634e786cc",
-      "title": "CBRN Resource Links",
-      "source": "CBRN Professionals",
-      "cat": "戰術救護",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://cbrnprofessionals.com/cbrn-resource-links/"
-    },
-    {
       "id": "48c630a34218",
       "title": "CTOMS Academy Online Training Online Training",
       "source": "CTOMS",
@@ -1722,7 +1762,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=d877e52f1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=1&_sid=0d4646fa9&_ss=r"
     },
     {
       "id": "e98a59a12ad9",
@@ -1732,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=d877e52f1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=2&_sid=0d4646fa9&_ss=r"
     },
     {
       "id": "fe95ff73d75a",
