@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T00:57:52.752977+00:00",
-  "count": 186,
-  "course_count": 76,
-  "news_count": 110,
+  "updated": "2026-12-23T09:26:49.151738+00:00",
+  "count": 193,
+  "course_count": 81,
+  "news_count": 112,
   "items": [
     {
       "id": "f40e310127a9",
@@ -75,6 +75,26 @@
       "url": "https://www.sem.org.tw/Activity/A/Details/33524"
     },
     {
+      "id": "247349a8ddae",
+      "title": "2027台灣實證醫學學會 初階實證工作坊 (大林慈濟醫院場)",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-04-24",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list/view/528f85e61085a9a305afbbbf73caef62"
+    },
+    {
+      "id": "0f5c21cd16ee",
+      "title": "2027/04/24(六)台灣實證醫學學會 初階實證工作坊 (大林慈濟醫院場)2026-12-22",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-04-24",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
+    },
+    {
       "id": "615d5311fa70",
       "title": "2027系統性文獻回顧與統合分析工作坊(春季班)─入門實作班｜從研究問題到森林圖",
       "source": "台灣實證醫學學會",
@@ -83,6 +103,26 @@
       "date": "2027-05-22",
       "deadline": null,
       "url": "https://www.tebma.org.tw/event/list/view/91a3e2699f2334779f0e4db917535dbe"
+    },
+    {
+      "id": "9d0695f8814f",
+      "title": "2027/05/22(六) 系統性文獻回顧與統合分析工作坊(春季班)─入門實作班2026-12-23",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-22",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
+    },
+    {
+      "id": "df20b61ff531",
+      "title": "2027/05/22-23(六+日)系統性文獻回顧與統合分析工作坊(春季班)─完整研習班（雙日全程）2026-12-23",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-22",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
     },
     {
       "id": "c13a8f30da33",
@@ -103,6 +143,16 @@
       "date": "2027-05-23",
       "deadline": null,
       "url": "https://www.tebma.org.tw/event/list/view/d48a351c52be510af6b9e9b0fc466edb"
+    },
+    {
+      "id": "0fc9b71fdfb7",
+      "title": "2027/05/23(日)系統性文獻回顧與統合分析工作坊(春季班)─ 進階研習班2026-12-23",
+      "source": "台灣實證醫學學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-05-23",
+      "deadline": null,
+      "url": "https://www.tebma.org.tw/event/list"
     },
     {
       "id": "afb12390577b",
@@ -445,44 +495,44 @@
       "url": "https://tamis.org.tw/activity/44/1287"
     },
     {
-      "id": "6013f07e99f1",
-      "title": "置頂-★★★ 學會醫事課程開課一覽表 ★★★",
+      "id": "bdee085d04e6",
+      "title": "★★★ 學會醫事・長照課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=3"
+      "url": "https://www.tmed.com.tw/activity/event_news_detail.php?arg=akce0wJtj9x2XYNynNonaB9%2B99mIEbn0qjcYxL%2FMpdxB8RY4Zg"
     },
     {
-      "id": "d7214e0797a5",
-      "title": "置頂-★★★ 高雄中山、鳯山、路竹、台中教室長照課程開課一覽表 ★★★",
+      "id": "8a6ef88d1fe7",
+      "title": "★★★ 醫事課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=106"
+      "url": "https://www.tmed.com.tw/activity/event_news_detail.php?arg=bxUeglUxjNF2XYNynNonaB9%2B99qIEbn0qjcYxL%2FMpdxB8RY4Zg"
     },
     {
-      "id": "5de0abaf18c4",
-      "title": "置頂-課程錄取名單",
+      "id": "fa27e234fe40",
+      "title": "★★★ 長照高雄中山、鳯山、路竹、台中教室課程開課一覽表 ★★★",
       "source": "臺灣醫事繼續教育學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.tmed.com.tw/site_item_content_2.php?site_map_item_id=48"
+      "url": "https://www.tmed.com.tw/activity/event_news_detail.php?arg=bkAZgwc7hYB2XYNynNonaB9%2B99uIEbn0qjcYxL%2FMpdxB8RY4Zg"
     },
     {
-      "id": "bd588bd49cc7",
-      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf",
+      "id": "441199b418b9",
+      "title": "TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261223.pdf",
       "source": "臺灣燒傷暨傷口照護學會",
       "cat": "台灣學會",
       "type": "course",
       "date": null,
       "deadline": null,
-      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261207.pdf"
+      "url": "https://www.burn.org.tw/attachments/article/307/TSBIWH®_第十一屆專業傷口照護訓練課程-課程表20261223.pdf"
     },
     {
       "id": "e4aa49328311",
@@ -683,6 +733,26 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
+    },
+    {
+      "id": "b098da9f2e27",
+      "title": "理事長的話",
+      "source": "台灣運動醫學學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.sma.org.tw/index.html"
+    },
+    {
+      "id": "b262c448b308",
+      "title": "本屆理監事",
+      "source": "台灣運動醫學學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.sma.org.tw/about3.html"
     },
     {
       "id": "5bfcff8d3c72",
@@ -1772,7 +1842,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=1&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/low-titer-o-whole-blood-kit-ltowb?_pos=1&_sid=6d598ee1b&_ss=r"
     },
     {
       "id": "25270ec14c56",
@@ -1782,7 +1852,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=2&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx-nesting-systems?_pos=2&_sid=6d598ee1b&_ss=r"
     },
     {
       "id": "e98a59a12ad9",
@@ -1792,7 +1862,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=3&_sid=b8e753c6b&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/bloodboxx%E2%84%A2-ems?_pos=3&_sid=6d598ee1b&_ss=r"
     },
     {
       "id": "fe95ff73d75a",
