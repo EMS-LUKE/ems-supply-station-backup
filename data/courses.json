@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T01:05:07.947819+00:00",
-  "count": 194,
-  "course_count": 81,
-  "news_count": 113,
+  "updated": "2026-12-24T09:43:21.199325+00:00",
+  "count": 197,
+  "course_count": 82,
+  "news_count": 115,
   "items": [
     {
       "id": "f40e310127a9",
@@ -45,6 +45,16 @@
       "url": "https://www.sem.org.tw/Activity/A/Details/33527"
     },
     {
+      "id": "1609ab9e3977",
+      "title": "基層未分化急症雙月會-第一場 社團法人台灣急診醫學會",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "course",
+      "date": "2027-01-26",
+      "deadline": "2027-01-26",
+      "url": "https://www.sem.org.tw/Activity/A/Details/33587"
+    },
+    {
       "id": "ebc0b5bb46b1",
       "title": "2027系統性回顧高階搜尋工作坊",
       "source": "台灣實證醫學學會",
@@ -85,8 +95,8 @@
       "url": "https://www.tebma.org.tw/event/list/view/528f85e61085a9a305afbbbf73caef62"
     },
     {
-      "id": "0f5c21cd16ee",
-      "title": "2027/04/24(六)台灣實證醫學學會 初階實證工作坊 (大林慈濟醫院場)2026-12-22",
+      "id": "3bf196ec2417",
+      "title": "2027/04/24(六)初階實證工作坊 (大林慈濟醫院場)2026-12-22",
       "source": "台灣實證醫學學會",
       "cat": "台灣學會",
       "type": "course",
@@ -763,6 +773,26 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
+    },
+    {
+      "id": "b098da9f2e27",
+      "title": "理事長的話",
+      "source": "台灣運動醫學學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.sma.org.tw/index.html"
+    },
+    {
+      "id": "b262c448b308",
+      "title": "本屆理監事",
+      "source": "台灣運動醫學學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.sma.org.tw/about3.html"
     },
     {
       "id": "5bfcff8d3c72",
@@ -1852,7 +1882,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=04372d0dd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1862,7 +1892,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=04372d0dd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1872,7 +1902,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=04372d0dd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -1882,7 +1912,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=04372d0dd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1892,7 +1922,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=04372d0dd&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=c0f3935b0&_ss=r"
     },
     {
       "id": "715383a36e2a",
