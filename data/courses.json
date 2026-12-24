@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T18:30:50.734870+00:00",
-  "count": 195,
+  "updated": "2026-12-24T01:05:07.947819+00:00",
+  "count": 194,
   "course_count": 81,
-  "news_count": 114,
+  "news_count": 113,
   "items": [
     {
       "id": "f40e310127a9",
@@ -153,16 +153,6 @@
       "date": "2027-05-23",
       "deadline": null,
       "url": "https://www.tebma.org.tw/event/list"
-    },
-    {
-      "id": "afb12390577b",
-      "title": "申請「特定美容醫學處置曁（一般）美容醫學手術之訓練課程時數」抵免",
-      "source": "台灣急診醫學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": "2026-09-24",
-      "deadline": null,
-      "url": "https://www.sem.org.tw/News/5/Details/1658"
     },
     {
       "id": "e3ff6fa1a47f",
@@ -1862,7 +1852,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=04372d0dd&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1872,7 +1862,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=04372d0dd&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1882,7 +1872,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=04372d0dd&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -1892,7 +1882,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=4&_sid=04372d0dd&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1902,7 +1892,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=aa7a8abc1&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=04372d0dd&_ss=r"
     },
     {
       "id": "715383a36e2a",
