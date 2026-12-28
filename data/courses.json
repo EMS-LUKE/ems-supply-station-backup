@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T10:42:19.532881+00:00",
-  "count": 192,
+  "updated": "2026-12-28T21:54:09.620944+00:00",
+  "count": 189,
   "course_count": 76,
-  "news_count": 116,
+  "news_count": 113,
   "items": [
     {
       "id": "ab493659c5a7",
@@ -193,6 +193,26 @@
       "date": "2026-10-22",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1673"
+    },
+    {
+      "id": "c0bbf77b5c63",
+      "title": "置頂 2026/10/22薔琵（CHAMPI）颱風來襲台北市停止上班，臺大醫院10月23日（週五）門診開診情形門診公告",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": "2026-10-22",
+      "deadline": null,
+      "url": "http://www.ntuh.gov.tw/ntuch/News.action?q_type=-1&q_itemCode=19490"
+    },
+    {
+      "id": "a60dcfd93a4f",
+      "title": "置頂 2026/10/22薔琵（CHAMPI）颱風來襲台北市停止上班，臺大醫院10月23日（週五）門診開診情形公告事項",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": "2026-10-22",
+      "deadline": null,
+      "url": "http://www.ntuh.gov.tw/ntuch/News.action?q_type=-1&q_itemCode=19490"
     },
     {
       "id": "907f397df2c4",
@@ -765,26 +785,6 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
     },
     {
-      "id": "b098da9f2e27",
-      "title": "理事長的話",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/index.html"
-    },
-    {
-      "id": "b262c448b308",
-      "title": "本屆理監事",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/about3.html"
-    },
-    {
       "id": "5bfcff8d3c72",
       "title": "理監事名單",
       "source": "台灣運動醫學醫學會",
@@ -1063,6 +1063,16 @@
       "date": null,
       "deadline": null,
       "url": "https://www.anne.educationcampus.html"
+    },
+    {
+      "id": "9215ddd87f3a",
+      "title": "活動訊息 （另開視窗）",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.ntuh.gov.tw/ntuch/activity"
     },
     {
       "id": "13992081a2b3",
@@ -1475,46 +1485,6 @@
       "url": "https://www.foamfrat.com/shop-merch"
     },
     {
-      "id": "70d34a5fccd1",
-      "title": "JOIN TODAY",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
-      "id": "0698483439b7",
-      "title": "Enroll for free",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/enroll/3262146"
-    },
-    {
-      "id": "a56497f44850",
-      "title": "View more courses",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/collections"
-    },
-    {
-      "id": "222cb12ad6aa",
-      "title": "Join Today!",
-      "source": "The Medical Lounge",
-      "cat": "資料庫/媒體",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.themedicallounge.co.uk/bundles/Prehospital-Academy"
-    },
-    {
       "id": "17fc455f2e13",
       "title": "Committee for TacticalEmergency Casualty Care C-TECC",
       "source": "C-TECC",
@@ -1832,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=c1b1a656e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=d580934a9&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1842,7 +1812,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=c1b1a656e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=d580934a9&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1852,7 +1822,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=c1b1a656e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=d580934a9&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1862,7 +1832,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=c1b1a656e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=d580934a9&_ss=r"
     },
     {
       "id": "e099f3dd4334",
@@ -1872,7 +1842,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=5&_sid=c1b1a656e&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=5&_sid=d580934a9&_ss=r"
     },
     {
       "id": "715383a36e2a",
