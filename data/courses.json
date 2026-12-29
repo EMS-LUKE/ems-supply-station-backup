@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T14:19:56.830494+00:00",
-  "count": 191,
+  "updated": "2026-12-29T21:43:49.945173+00:00",
+  "count": 189,
   "course_count": 77,
-  "news_count": 114,
+  "news_count": 112,
   "items": [
     {
       "id": "ab493659c5a7",
@@ -183,26 +183,6 @@
       "date": "2026-10-22",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1673"
-    },
-    {
-      "id": "c0bbf77b5c63",
-      "title": "置頂 2026/10/22薔琵（CHAMPI）颱風來襲台北市停止上班，臺大醫院10月23日（週五）門診開診情形門診公告",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": "2026-10-22",
-      "deadline": null,
-      "url": "http://www.ntuh.gov.tw/ntuch/News.action?q_type=-1&q_itemCode=19490"
-    },
-    {
-      "id": "a60dcfd93a4f",
-      "title": "置頂 2026/10/22薔琵（CHAMPI）颱風來襲台北市停止上班，臺大醫院10月23日（週五）門診開診情形公告事項",
-      "source": "臺大兒童醫院",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": "2026-10-22",
-      "deadline": null,
-      "url": "http://www.ntuh.gov.tw/ntuch/News.action?q_type=-1&q_itemCode=19490"
     },
     {
       "id": "907f397df2c4",
@@ -1822,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=ddcea61f5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=71b05f83d&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1832,7 +1812,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=ddcea61f5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=71b05f83d&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1842,7 +1822,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=ddcea61f5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=71b05f83d&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1852,7 +1832,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=ddcea61f5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=71b05f83d&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1862,7 +1842,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=ddcea61f5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=71b05f83d&_ss=r"
     },
     {
       "id": "715383a36e2a",
