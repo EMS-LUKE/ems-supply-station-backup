@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T05:24:51.986066+00:00",
-  "count": 187,
+  "updated": "2026-12-29T14:19:56.830494+00:00",
+  "count": 191,
   "course_count": 77,
-  "news_count": 110,
+  "news_count": 114,
   "items": [
     {
       "id": "ab493659c5a7",
@@ -533,6 +533,46 @@
       "date": null,
       "deadline": null,
       "url": "https://www.tmed.com.tw/activity/event_news_detail.php?arg=bkAZgwc7hYB2XYNynNonaB9%2B99uIEbn0qjcYxL%2FMpdxB8RY4Zg"
+    },
+    {
+      "id": "fbce3e42c088",
+      "title": "訂購《醫療資訊雜誌》價格調漲公告！",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
+      "id": "9a0839e960e5",
+      "title": "2026下半年醫學資訊管理師/分析師成績公告，詳附件。",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
+      "id": "4a34d6b45756",
+      "title": "2026下半年醫學資訊管理師/分析師檢定考試題目暨答案公告",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
+    },
+    {
+      "id": "9c1b6c4691ec",
+      "title": "2026下半年醫資管理師/分析師檢定考場公告，請見附件。",
+      "source": "台灣醫學資訊學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": null,
+      "deadline": null,
+      "url": "https://www.medinfo.org.tw"
     },
     {
       "id": "441199b418b9",
@@ -1782,7 +1822,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=969e3094c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=ddcea61f5&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1792,7 +1832,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=969e3094c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=ddcea61f5&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1802,7 +1842,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=969e3094c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=ddcea61f5&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1812,17 +1852,17 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=969e3094c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=ddcea61f5&_ss=r"
     },
     {
-      "id": "e099f3dd4334",
-      "title": "TacMed™ Saline Lock Kit",
+      "id": "4d680f23a2b4",
+      "title": "TacMed™ Pocket Medical",
       "source": "Tactical Medicine Training & Equipment",
       "cat": "戰術救護",
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-saline-lock-kit?_pos=5&_sid=969e3094c&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=ddcea61f5&_ss=r"
     },
     {
       "id": "715383a36e2a",
