@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-30T04:19:10.269845+00:00",
-  "count": 186,
-  "course_count": 76,
-  "news_count": 110,
+  "updated": "2026-12-30T13:30:17.251892+00:00",
+  "count": 190,
+  "course_count": 77,
+  "news_count": 113,
   "items": [
+    {
+      "id": "1c68f5007a50",
+      "title": "115年度高級救護技術員(EMT-P)甄試初審合格名單",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1704"
+    },
+    {
+      "id": "cc572de07a22",
+      "title": "115年度EMT-P甄試筆試題目及答案",
+      "source": "台灣急診醫學會",
+      "cat": "台灣學會",
+      "type": "news",
+      "date": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.sem.org.tw/News/11/Details/1703"
+    },
     {
       "id": "6db925e8affe",
       "title": "116年住院醫師緊急醫療系統訓練課程(北榮場)【線上+實體】 社團法人台灣急診醫學會",
@@ -173,6 +193,26 @@
       "date": "2026-10-22",
       "deadline": null,
       "url": "https://www.sem.org.tw/News/11/Details/1673"
+    },
+    {
+      "id": "c0bbf77b5c63",
+      "title": "置頂 2026/10/22薔琵（CHAMPI）颱風來襲台北市停止上班，臺大醫院10月23日（週五）門診開診情形門診公告",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": "2026-10-22",
+      "deadline": null,
+      "url": "http://www.ntuh.gov.tw/ntuch/News.action?q_type=-1&q_itemCode=19490"
+    },
+    {
+      "id": "a60dcfd93a4f",
+      "title": "置頂 2026/10/22薔琵（CHAMPI）颱風來襲台北市停止上班，臺大醫院10月23日（週五）門診開診情形公告事項",
+      "source": "臺大兒童醫院",
+      "cat": "台灣急救社群",
+      "type": "news",
+      "date": "2026-10-22",
+      "deadline": null,
+      "url": "http://www.ntuh.gov.tw/ntuch/News.action?q_type=-1&q_itemCode=19490"
     },
     {
       "id": "907f397df2c4",
@@ -1039,7 +1079,7 @@
       "title": "活動訊息 （另開視窗）",
       "source": "臺大兒童醫院",
       "cat": "台灣急救社群",
-      "type": "news",
+      "type": "course",
       "date": null,
       "deadline": null,
       "url": "https://www.ntuh.gov.tw/ntuch/activity"
@@ -1772,7 +1812,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=45bbdd212&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1782,7 +1822,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=45bbdd212&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1792,7 +1832,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=45bbdd212&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1802,7 +1842,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=45bbdd212&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1812,7 +1852,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=45bbdd212&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=19aae44bb&_ss=r"
     },
     {
       "id": "715383a36e2a",
