@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T01:48:34.668515+00:00",
-  "count": 189,
+  "updated": "2027-01-01T10:33:30.882064+00:00",
+  "count": 186,
   "course_count": 76,
-  "news_count": 113,
+  "news_count": 110,
   "items": [
     {
       "id": "6db925e8affe",
@@ -775,26 +775,6 @@
       "url": "https://www.tana.org.tw/news/news_info.asp?/1104.html"
     },
     {
-      "id": "b098da9f2e27",
-      "title": "理事長的話",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/index.html"
-    },
-    {
-      "id": "b262c448b308",
-      "title": "本屆理監事",
-      "source": "台灣運動醫學學會",
-      "cat": "台灣學會",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.sma.org.tw/about3.html"
-    },
-    {
       "id": "5bfcff8d3c72",
       "title": "理監事名單",
       "source": "台灣運動醫學醫學會",
@@ -1113,16 +1093,6 @@
       "date": null,
       "deadline": null,
       "url": "https://www.hear-aed.com.tw/news/hearaed-updates/%e8%81%bd%e8%a6%8baed%ef%bd%9c2026%e5%b9%b410%e6%9c%88%e3%80%8111%e6%9c%88%e5%88%b0%e5%a0%b4%e6%88%90%e6%9e%9c%e5%87%ba%e7%88%90%e3%80%91/"
-    },
-    {
-      "id": "38c215d8bf19",
-      "title": "聽見AED 臉書動態",
-      "source": "臺灣愛陌生安全推廣協會",
-      "cat": "台灣急救社群",
-      "type": "news",
-      "date": null,
-      "deadline": null,
-      "url": "https://www.hear-aed.com.tw/news/category/hearaed-updates/"
     },
     {
       "id": "b22c2e9061fd",
@@ -1802,7 +1772,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=26c8a38b5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/nar-individual-patrol-officer-kit-ipok?_pos=1&_sid=fd772fbe1&_ss=r"
     },
     {
       "id": "6d97b963ef23",
@@ -1812,7 +1782,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=26c8a38b5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/mini-trauma-aid-kit-mini-tak?_pos=2&_sid=fd772fbe1&_ss=r"
     },
     {
       "id": "b19e6d367f80",
@@ -1822,7 +1792,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=26c8a38b5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/saline-lock-kit?_pos=3&_sid=fd772fbe1&_ss=r"
     },
     {
       "id": "40b63028b17c",
@@ -1832,7 +1802,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=26c8a38b5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-field-blood-transfusion-kit?_pos=4&_sid=fd772fbe1&_ss=r"
     },
     {
       "id": "4d680f23a2b4",
@@ -1842,7 +1812,7 @@
       "type": "news",
       "date": null,
       "deadline": null,
-      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=26c8a38b5&_ss=r"
+      "url": "https://www.tactical-medicine.com/products/tacmed-pocket-medical?_pos=5&_sid=fd772fbe1&_ss=r"
     },
     {
       "id": "715383a36e2a",
